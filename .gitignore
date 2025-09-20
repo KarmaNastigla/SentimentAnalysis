@@ -1,0 +1,212 @@
+# Общие системные файлы
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.bak
+*.tmp
+*.swp
+*~
+~$*
+
+# Файлы IDE/редакторов
+.idea/
+.vscode/
+*.code-workspace
+*.sublime-*
+*.sublime-project
+*.sublime-workspace
+
+# Python специфичные файлы
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py.class
+.python-version
+.pytest_cache/
+.mypy_cache/
+.pyre/
+
+# Виртуальные окружения и environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.docker
+.env.prod
+venv/
+.env/
+.venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+pip-selfcheck.json
+
+# Логи и отладочные данные
+*.log
+*.log.*
+logs/
+*.sqlite
+*.sql
+*.db
+debug.log
+
+# Jupyter ноутбуки
+.ipynb_checkpoints/
+*.ipynb
+.ipynb_checkpoints/
+
+# Docker и сборки
+docker-compose.override.yml
+.dockerignore
+docker-data/
+.docker/
+build/
+dist/
+
+# Модели и большие файлы (исключаем все содержимое папки model)
+/model/*
+!/model/README.md
+!/model/.gitkeep
+
+# Исключаем конкретные файлы моделей
+*.pth
+*.h5
+*.pb
+*.onnx
+*.joblib
+*.bin
+*.weights
+*.safetensors
+*.pt
+*.ckpt
+
+# Тестовые данные и кэши
+/test_data/
+/tmp/
+/.tmp/
+/.cache/
+.cache/
+*.npy
+*.npz
+*.pickle
+*.pkl
+
+# Фронтенд специфичные файлы
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.lock-wscript
+.eslintcache
+*.tsbuildinfo
+.next/
+.nuxt/
+dist/
+build/
+*.min.js
+*.min.css
+.sass-cache/
+.jekyll-cache/
+.parcel-cache/
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+.coverage_html/
+
+# Профилирование и отладка
+.profile
+*.prof
+*.dot
+*.svg
+
+# Документация
+_site/
+docs/_build/
+*.pdf
+*.epub
+*.mobi
+.docz/
+
+# Операционные системы
+*.7z
+*.dmg
+*.iso
+*.msi
+*.tar.gz
+*.zip
+*.rar
+
+# Резервные копии
+*.backup
+*.orig
+*.rej
+
+# Макросы и скрипты
+*.bat
+*.cmd
+*.sh
+
+# Бинарные файлы
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Конфигурационные файлы (локальные копии)
+config.local.yaml
+config.local.yml
+config.local.json
+config.dev.*
+settings.local.*
+
+# Миграции баз данных
+migrations/
+*.migration
+
+# Исключения (разрешаем только нужные файлы)
+!README.md
+!LICENSE
+!.gitignore
+!requirements.txt
+!docker-compose.yml
+!Dockerfile
+
+# Пустые файлы-плейсхолдеры (разрешаем)
+!.gitkeep
+!.empty
+
+# Папка model - разрешаем только README и .gitkeep
+!/model/
+/model/*
+!/model/README.md
+!/model/.gitkeep
+
+# Папка best_model - разрешаем только README и .gitkeep
+!/model/best_model/
+/model/best_model/*
+!/model/best_model/README.md
+!/model/best_model/.gitkeep
+
+# Папки проекта - разрешаем структуру
+!/backend/
+!/frontend/
+!/model/
+
+# Важные конфиги в папках проекта
+!*/README.md
+!*/.gitignore
+!*/requirements.txt
+!*/Dockerfile
+
+# Файлы проекта в подпапках
+!backend/app/*.py
+!frontend/*.py
